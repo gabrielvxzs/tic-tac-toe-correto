@@ -58,7 +58,7 @@ function App() {
   // Renderização do componente
   return (
     <div>
-      <h1>Jogo da Velha</h1>
+      <h1>Jogo do Biel</h1>
 
       {/* Tabuleiro: mapeia cada posição do array em um botão */}
       <div className="board">
